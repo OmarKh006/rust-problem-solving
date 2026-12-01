@@ -5,9 +5,7 @@ fn main() {
 }
 fn int_to_bin(mut n: i32) -> i32 {
     let mut s = 0;
-    if n == 0 {
-        return s;
-    }
+
     while n > 0 {
         if n % 2 != 0 {
             s += 1;
