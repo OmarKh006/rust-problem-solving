@@ -1,19 +1,19 @@
 fn main() {
-    let mut n = 7;
-    let mut matches = 0;
-
-    loop {
-        if n == 1 {
-            break;
+    let n: i32 = 2147483645;
+    let s = int_to_bin(n);
+    println!("{}", s);
+}
+fn int_to_bin(mut n: i32) -> i32 {
+    let mut s = 0;
+    if n == 0 {
+        return s;
+    }
+    while n > 0 {
+        if n % 2 != 0 {
+            s += 1;
         }
-        if n % 2 == 0 {
-            matches += n/2;
-            n /= 2;
-        } else {
-            matches += (n-1)/2;
-            n = (n + 1)/2;
-        }
+        n = n / 2;
     }
 
-    println!("{}", matches);
+    return s;
 }
