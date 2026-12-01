@@ -1,21 +1,19 @@
 fn main() {
-    let n = 1162261467;
-    let base: i32 = 3;
-    let test = base.pow(19);
+    let mut n = 7;
+    let mut matches = 0;
 
-    if n == 1 {
-        println!("true");
-        return;
+    loop {
+        if n == 1 {
+            break;
+        }
+        if n % 2 == 0 {
+            matches += n/2;
+            n /= 2;
+        } else {
+            matches += (n-1)/2;
+            n = (n + 1)/2;
+        }
     }
-    if n < 1 {
-        println!("false");
-        return;
-    }
-    if test % n == 0 {
-        println!("true");
-        return;
-    } else {
-        println!("false");
-        return;
-    }
+
+    println!("{}", matches);
 }
