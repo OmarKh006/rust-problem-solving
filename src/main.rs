@@ -1,22 +1,26 @@
 fn main() {
-    let number:i32 = 56;
-    let mut m = number - 1;
-
-    if number >= 0 && number <= 9 {
-        println!("{}", number);
+    let n: i32 = 2;
+    let mut x: i32 = 0;
+    let mut y: i32 = 1;
+    let mut z: i32 = 1;
+    let mut c: i32 = 2;
+    let mut temp: i32;
+    let mut temp2: i32;
+    if n == 0 {
+        println!("{}", 0);
         return;
     }
-
-    if number % 9 == 0 {
-        println!("{}", number);
+    if n == 1 || n == 2 {
+        println!("{}", 1);
         return;
     }
-
-    while m % 9 != 0 {
-        m -= 1;
+    for _x in 3..=n {
+        c = x + y + z;
+        temp = z;
+        z = c;
+        temp2 = y;
+        y = temp;
+        x = temp2;
     }
-
-    println!("{}", number - m);
-    
+    println!("{}", c);
 }
-
