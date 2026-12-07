@@ -1,26 +1,15 @@
 fn main() {
-    let n: i32 = 2;
-    let mut x: i32 = 0;
-    let mut y: i32 = 1;
-    let mut z: i32 = 1;
-    let mut c: i32 = 2;
-    let mut temp: i32;
-    let mut temp2: i32;
-    if n == 0 {
-        println!("{}", 0);
-        return;
+    let x: i32 = 808201;
+
+    let x = x as i64;
+
+    let mut y: i64 = 0;
+
+    let c: i32;
+
+    while y * y <= x {
+        y += 1;
     }
-    if n == 1 || n == 2 {
-        println!("{}", 1);
-        return;
-    }
-    for _x in 3..=n {
-        c = x + y + z;
-        temp = z;
-        z = c;
-        temp2 = y;
-        y = temp;
-        x = temp2;
-    }
+    c = y as i32 - 1;
     println!("{}", c);
 }
