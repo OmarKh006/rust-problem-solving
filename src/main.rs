@@ -1,15 +1,12 @@
 fn main() {
-    let x: i32 = 808201;
-
-    let x = x as i64;
-
-    let mut y: i64 = 0;
-
-    let c: i32;
-
-    while y * y <= x {
-        y += 1;
+    let n = 100;
+    if n <= 1 {
+        println!("{}", 0);
+        return;
     }
-    c = y as i32 - 1;
-    println!("{}", c);
+    if n % 2 == 0 {
+        println!("{}", n / 2);
+        return;
+    }
+    println!("{}", n);
 }
